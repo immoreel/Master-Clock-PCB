@@ -1,0 +1,14 @@
+PASS 270 internal combinations, 8 beats each. Every edge, pulse width limits, swing and all 6 divisions.
+PASS 20 -> 300 BPM at +120 ms, 1 new clock in 2 ms (was 14).
+PASS 50000 rapid changes of tempo, division, swing and width. No internal tick interval below 8.3 ms.
+PASS MIDI loss 20 BPM, first gap 156.3 ms, still running.
+PASS MIDI loss 60 BPM, first gap 52.1 ms, still running.
+PASS MIDI loss 120 BPM, first gap 26.1 ms, still running.
+PASS MIDI loss 180 BPM, first gap 17.4 ms, still running.
+PASS MIDI loss 300 BPM, first gap 10.5 ms, still running.
+PASS MIDI reconnect without immediate duplicate, Stop, Continue, Start and pulse clearing.
+PASS PulseW ADC 5 -> 5 ms on CLK1
+PASS PulseW ADC 512 -> 52 ms on CLK1
+PASS PulseW ADC 1023 -> 100 ms on CLK1
+PASS both ADC reads per channel with intentional bad first conversion, CV1 range, hysteresis and manual restore.
+PASS v1.3 settings, delayed save, tap x6, encoder, 4 menus, timeout, transport, 1024 display bytes, missing screen and recovery.

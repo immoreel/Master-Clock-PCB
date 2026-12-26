@@ -1,0 +1,18 @@
+ERC report (2026-12-25T23:36:57, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol '6N137' doesn't match copy in library 'Isolator'
+    ; warning
+    @(78.74 mm, 96.52 mm): Symbol U2 [6N137]
+[lib_symbol_mismatch]: Symbol 'Arduino_Nano_v3.x' doesn't match copy in library 'MCU_Module'
+    ; warning
+    @(190.50 mm, 78.74 mm): Symbol U1 [Arduino_Nano_v3.x]
+
+ ** ERC messages: 2  Errors 0  Warnings 2
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

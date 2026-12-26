@@ -1,0 +1,5 @@
+Closed 100 x 80 mm profile 100.0 200.0 60.0 140.0
+F: 135 X2 pad/net labels, 139 soldermask openings and all drill positions agree
+B: 135 X2 pad/net labels, 139 soldermask openings and all drill positions agree
+Physical copper raster 20 um/pixel, connected through PTH centres before drilling: 9045 pad pairs verified; 0 opens, 0 shorts.
+Independent check of exported data. No test of finished boards, fabrication tolerances or audio stability.

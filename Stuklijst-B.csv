@@ -1,0 +1,54 @@
+﻿Referentie;Aantal;Waarde;Uitvoering;KiCad-footprint
+C1;1;100nF;Keramisch, steek 5 mm, 50 V;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C2;1;100uF 25V;Max. Ø8 mm, steek 3,5 mm;Capacitor_THT:CP_Radial_D8.0mm_P3.50mm
+C3;1;100nF;Keramisch, steek 5 mm, 50 V;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C4;1;100nF;Keramisch, steek 5 mm, 50 V;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+D1;1;1N4148;Let op de band aan de kathode;Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+D2;1;1N4148;Let op de band aan de kathode;Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+D3;1;1N4148;Let op de band aan de kathode;Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+D4;1;1N4148;Let op de band aan de kathode;Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+D5;1;1N4148;Let op de band aan de kathode;Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+D6;1;1N4001;Let op de band aan de kathode;Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+H1;1;M3;Montagegat, geen elektrisch onderdeel;MountingHole:MountingHole_3.2mm_M3
+H2;1;M3;Montagegat, geen elektrisch onderdeel;MountingHole:MountingHole_3.2mm_M3
+H3;1;M3;Montagegat, geen elektrisch onderdeel;MountingHole:MountingHole_3.2mm_M3
+H4;1;M3;Montagegat, geen elektrisch onderdeel;MountingHole:MountingHole_3.2mm_M3
+J1;1;MIDI_IN;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J2;1;MIDI_OUT1;Male header 2,54 mm, 3 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+J3;1;MIDI_OUT2;Male header 2,54 mm, 3 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+J4;1;CLK1;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J5;1;CLK2;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J6;1;CLK3;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J7;1;CLK4;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J8;1;PO_SYNC;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J9;1;RUN;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J10;1;CV_IN1;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J11;1;CV_IN2;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J12;1;OLED;Male header 2,54 mm, 4 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+J13;1;ENCODER;Male header 2,54 mm, 5 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+J14;1;START;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J15;1;TAP;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J16;1;LED;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J17;1;DC_9V;Male header 2,54 mm, 2 pinnen;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+R1;1;220;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R2;1;220;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R3;1;220;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R4;1;220;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R5;1;220;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R6;1;1k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R7;1;1k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R8;1;1k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R9;1;1k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R10;1;1k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R11;1;47k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R12;1;10k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R13;1;1k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R14;1;100k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R15;1;100k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R16;1;100k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R17;1;100k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R18;1;1k;¼ W metaalfilm 1%, DIN 0207, steek 10,16 mm;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+U1;1;Arduino_Nano (LGT8F328P);Nano 5 V 16 MHz, USB boven;Module:Arduino_Nano
+U2;1;6N137;DIP-8, inkeping boven;Package_DIP:DIP-8_W7.62mm_Socket
+U1;2;Female header;1 × 15, 2,54 mm;
+U2;1;IC-voet DIP-8;7,62 mm;

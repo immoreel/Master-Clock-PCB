@@ -1,0 +1,158 @@
+** Drc report for master-clock.kicad_pcb **
+** Created on 2026-12-26T00:23:12 **
+** Report includes: Errors, Warnings **
+
+** Found 46 DRC violations **
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(131.5000 mm, 102.5000 mm): Footprint R6
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(150.1800 mm, 114.5000 mm): Footprint R3
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(141.2800 mm, 114.5000 mm): Footprint R1
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(185.5000 mm, 134.0000 mm): Footprint J9
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(136.2000 mm, 114.5000 mm): Footprint R2
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'
+    Local override; warning
+    @(111.5000 mm, 102.0000 mm): Footprint D5
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(112.0000 mm, 65.0000 mm): Footprint J17
+[lib_footprint_mismatch]: Footprint 'C_Disc_D5.0mm_W2.5mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(132.0000 mm, 98.0000 mm): Footprint C1
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(145.1000 mm, 134.0000 mm): Footprint J3
+[lib_footprint_mismatch]: Footprint 'CP_Radial_D8.0mm_P3.50mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(124.0000 mm, 68.0000 mm): Footprint C2
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(117.3000 mm, 134.0000 mm): Footprint J16
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(194.0000 mm, 101.0000 mm): Footprint J14
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'
+    Local override; warning
+    @(132.0000 mm, 90.4000 mm): Footprint D4
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(179.2000 mm, 114.5000 mm): Footprint R11
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'
+    Local override; warning
+    @(132.0000 mm, 77.6000 mm): Footprint D2
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(173.2000 mm, 114.5000 mm): Footprint R10
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(123.6000 mm, 134.0000 mm): Footprint J10
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(160.3000 mm, 134.0000 mm): Footprint J5
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x04_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(194.0000 mm, 72.0000 mm): Footprint J12
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x05_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(194.0000 mm, 85.0000 mm): Footprint J13
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(145.1000 mm, 114.5000 mm): Footprint R4
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(194.0000 mm, 110.0000 mm): Footprint J15
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(129.9000 mm, 134.0000 mm): Footprint J11
+[lib_footprint_mismatch]: Footprint 'D_DO-41_SOD81_P10.16mm_Horizontal' does not match copy in library 'Diode_THT'
+    Local override; warning
+    @(119.5000 mm, 73.0000 mm): Footprint D6
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(131.5000 mm, 71.2000 mm): Footprint R15
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(179.2000 mm, 134.0000 mm): Footprint J8
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(136.2000 mm, 134.0000 mm): Footprint J2
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(172.9000 mm, 134.0000 mm): Footprint J7
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(111.0000 mm, 134.0000 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(154.8000 mm, 114.5000 mm): Footprint R7
+[lib_footprint_mismatch]: Footprint 'DIP-8_W7.62mm_Socket' does not match copy in library 'Package_DIP'
+    Local override; warning
+    @(119.0000 mm, 93.5000 mm): Footprint U2
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(117.3000 mm, 125.0000 mm): Footprint R18
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(111.0000 mm, 125.0000 mm): Footprint R5
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'
+    Local override; warning
+    @(132.0000 mm, 87.2000 mm): Footprint D3
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(131.5000 mm, 80.8000 mm): Footprint R16
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(131.5000 mm, 68.0000 mm): Footprint R14
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(154.0000 mm, 134.0000 mm): Footprint J4
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(166.9000 mm, 114.5000 mm): Footprint R9
+[lib_footprint_mismatch]: Footprint 'C_Disc_D5.0mm_W2.5mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(123.5000 mm, 76.5000 mm): Footprint C3
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(131.5000 mm, 84.0000 mm): Footprint R17
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(186.4000 mm, 114.5000 mm): Footprint R13
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(182.6000 mm, 114.5000 mm): Footprint R12
+[lib_footprint_mismatch]: Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'
+    Local override; warning
+    @(132.0000 mm, 74.4000 mm): Footprint D1
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(166.6000 mm, 134.0000 mm): Footprint J6
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'
+    Local override; warning
+    @(160.7000 mm, 114.5000 mm): Footprint R8
+[lib_footprint_mismatch]: Footprint 'C_Disc_D5.0mm_W2.5mm_P5.00mm' does not match copy in library 'Capacitor_THT'
+    Local override; warning
+    @(179.0000 mm, 73.5000 mm): Footprint C4
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
